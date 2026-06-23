@@ -36,9 +36,11 @@ http
 .authorizeHttpRequests(auth -> auth
 			.requestMatchers("/usuario/logar").permitAll()
 			.requestMatchers("/usuario/cadastrar").permitAll()
+			.requestMatchers("/usuario").permitAll()
 			.requestMatchers("/usuario/{id}").permitAll()
 			.requestMatchers("/tema").permitAll()
 			.requestMatchers("/tema/{id}").permitAll()
+			.requestMatchers("/postagem/titulo/{titulo}").permitAll()
 			.requestMatchers("/postagem").permitAll()
 			.requestMatchers("/postagem/{id}").permitAll()
 			.anyRequest().authenticated());
